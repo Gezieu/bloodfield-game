@@ -1,0 +1,61 @@
+  :root{--bg:#111715;--panel:#1b2420;--line:#3d4941;--text:#f3f0e6;--mute:#bdc7bc;--accent:#f3bc60}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--text);font:15px system-ui,sans-serif}
+  body{display:flex;flex-direction:column}
+  header{display:flex;flex-wrap:wrap;gap:20px;padding:10px 16px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+  header span{color:var(--mute)} header b{margin-left:6px}
+  main{position:relative;flex:1;min-height:0}
+  canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+  #fx{pointer-events:none}
+  #touch{position:absolute;inset:0;touch-action:none;user-select:none}
+  #touch[hidden],#joystick[hidden]{display:none}
+  #joystick{position:absolute;width:96px;height:96px;border:1px solid #eee9;border-radius:50%;pointer-events:none;background:#17221b80}
+  #joystick i{position:absolute;left:29px;top:29px;width:36px;height:36px;border-radius:50%;background:#ebede0b5}
+  .touch-buttons{position:absolute;right:12px;bottom:57px;width:min(47%,270px);display:grid;grid-template-columns:repeat(3,1fr);gap:5px;pointer-events:none}
+  .touch-buttons button,#touchPause{min-height:36px;font-size:11px;background:#192820da;color:var(--text);border:1px solid #91a794;pointer-events:auto}
+  #touchPause{position:absolute;left:12px;top:12px}
+  body.touching #fx{z-index:0}
+  canvas.play{cursor:none}
+  #menu{position:absolute;inset:0;display:flex;padding:16px;overflow:auto;background:#10161dd9}
+  #menu[hidden],#resume[hidden]{display:none}
+  .box{margin:auto;width:100%;max-width:420px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;display:grid;gap:9px}
+  h1{font-size:22px}
+  label{display:grid;gap:5px;color:var(--mute)}
+  label.check{display:flex;gap:8px;align-items:center}
+  select,button{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px}
+  input[type=range]{accent-color:var(--accent)}
+  button{cursor:pointer;background:var(--accent);color:#1a1200;border:0;font-weight:700}
+  button.alt{background:var(--bg);color:var(--text);border:1px solid var(--line)}
+  button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  p{color:var(--mute);line-height:1.45}
+  #result{color:var(--text);white-space:pre-line}
+  #cfg{display:grid;gap:9px} #cfg[hidden],#pick[hidden]{display:none} .row{display:flex;gap:8px} .row #start{flex:1;font-size:17px;padding:10px}
+  #gear,#infoBtn{width:48px;font-size:22px} #info[hidden]{display:none} #result:empty{display:none} #pick{position:absolute;inset:0;display:flex;padding:16px;overflow:auto;background:#10161dd9} .pg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .wb{background:var(--bg);color:var(--text);border:1px solid var(--line);display:grid;gap:3px;justify-items:center;font-weight:600;font-size:11px;padding:8px 4px} .wb:hover{border-color:var(--accent);color:var(--accent)} .wb img{width:100%;height:32px}
+  .ct{margin:8px 0 4px;font-weight:700;color:var(--text)} #pick .box{max-width:560px} .pg{grid-template-columns:repeat(3,1fr)!important}
+  body.playing header{display:flex}
+  header{display:none;align-items:center;gap:12px 26px;background:#141b17;padding:10px 22px;min-height:44px;font-size:13px}
+  #missionStatus{margin-right:auto;color:var(--accent);font-weight:750}
+  #menu{background:linear-gradient(90deg,#111915 0%,#111915fa 25%,#111915e8 39%,#11191540 75%,#10161110),linear-gradient(0deg,#0b100ecc,transparent 36%);padding:24px clamp(24px,6vw,94px)}
+  #menu .box{width:min(460px,100%);max-width:none;gap:14px;margin:auto 0;background:none;border:0;border-radius:0;padding:8px 0}
+  #menu h1{font-size:clamp(48px,6vw,85px);font-family:"Arial Black",system-ui,sans-serif;font-weight:950;line-height:.88;letter-spacing:-.078em;text-transform:uppercase}
+  #menu h1 span{display:block}
+  .secoes{display:flex;flex-wrap:wrap;gap:6px;width:fit-content}
+  .secoes a{display:flex;align-items:center;min-height:36px;padding:5px 10px;border:1px solid #536153;border-radius:5px;color:var(--text);background:#1c2722;text-decoration:none;font-size:13px;font-weight:700}
+  .secoes a[aria-current="page"]{border-color:var(--accent);color:var(--accent);background:#242922}
+  .secoes a:hover,.secoes a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .brief{border-left:2px solid var(--accent);padding-left:14px;display:grid;gap:4px}
+  #briefTitle{font-size:20px;line-height:1.15}
+  #briefText,#info,#result,#best{font-size:13px}
+  #briefText{max-width:46ch}
+  .selectors,#cfg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .selectors label,#cfg label{font-size:12px}
+  #cfg label[hidden]{display:none}
+  select{width:100%;min-height:38px;padding:6px 8px;background:#1c2722;border-radius:5px}
+  .row #start,#resume,#endVictory{border-radius:5px;min-height:44px}
+  #touch.celebrating :is([data-action="reload"],[data-action="grenade"],[data-action="scope"],[data-action="weapon"],[data-action="secondary"],[data-action="fire"],[data-action="sniper"]){visibility:hidden}
+  #gear,#infoBtn{border-radius:5px;background:#1c2722}
+  #result{padding:10px 12px;background:#202b24;border-left:2px solid var(--accent)}
+  #best:empty{display:none}
+  #pick{background:#111915e8}
+  @media(max-width:650px){#menu{padding:16px 20px;background:#111915eb}#menu h1{font-size:clamp(42px,12vw,65px)}header{gap:5px 15px;padding:7px 10px}#missionStatus{flex-basis:100%}header .reaction{display:none}}

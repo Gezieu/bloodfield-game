@@ -1,0 +1,82 @@
+{
+  "dificuldades": {
+    "easy": {
+      "sp": 0.75,
+      "dmg": 0.6,
+      "acc": 0.65,
+      "aim": 1.6,
+      "burst": 3,
+      "hide": 1.3
+    },
+    "medium": {
+      "sp": 1,
+      "dmg": 1,
+      "acc": 1,
+      "aim": 1.2,
+      "burst": 3,
+      "hide": 1
+    },
+    "hard": {
+      "sp": 1.25,
+      "dmg": 1.4,
+      "acc": 1.25,
+      "aim": 0.9,
+      "burst": 5,
+      "hide": 0.75
+    }
+  },
+  "modosEmEquipe": {
+    "dm": {
+      "name": "Mata-mata por equipes",
+      "goal": 30,
+      "unit": "abates",
+      "brief": "Dois times de sete. Chegue a 30 abates para vencer."
+    },
+    "ctf": {
+      "name": "Bandeiras por equipes",
+      "goal": 3,
+      "unit": "capturas",
+      "brief": "Roube a bandeira inimiga e volte à sua base com a bandeira azul em casa. Três capturas vencem a partida."
+    },
+    "area": {
+      "name": "Dominação",
+      "goal": 100,
+      "unit": "pontos",
+      "brief": "Domine os pontos A, B e C e defenda-os. A primeira equipe a somar 100 pontos vence."
+    }
+  },
+  "soldados": {
+    "sniper": {
+      "name": "SNIPER",
+      "col": [0.2, 0.27, 0.17],
+      "sp": 0
+    },
+    "rifle": {
+      "name": "FUZIL",
+      "col": [0.26, 0.31, 0.2],
+      "sp": 3.1
+    },
+    "shotgun": {
+      "name": "SHOTGUN",
+      "col": [0.42, 0.22, 0.18],
+      "sp": 4.3
+    },
+    "knife": {
+      "name": "FACA",
+      "col": [0.34, 0.14, 0.14],
+      "sp": 5.6
+    }
+  },
+  "canoDosSoldados": {
+    "knife": 0.7,
+    "sniper": 1.35,
+    "shotgun": 1.1,
+    "rifle": 0.95
+  },
+  "soldadosPadrao": ["sniper", "rifle", "shotgun", "knife", "rifle", "rifle", "shotgun"],
+  "bandeira": {
+    "extractionRadius": 2.4,
+    "flagRadius": 2.1,
+    "flagReturn": 18
+  }
+}

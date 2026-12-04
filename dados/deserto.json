@@ -1,0 +1,75 @@
+{
+  "nome": "Operação Miragem",
+  "briefing": "Atravesse as dunas com seu esquadrão, corte as comunicações inimigas e siga até a central subterrânea do Marechal de Ferro.",
+  "recorde": "campo-miragem-marechal",
+  "deserto": true,
+  "inicio": [-5, 31],
+  "preview": [-9, 5.4, 33, 0.16, -0.08],
+  "atmosfera": [0.79, 0.73, 0.61],
+  "geracao": { "semente": 417, "profundidadeDoSetor": 80, "distanciaDoCheckpoint": 9 },
+  "morros": [
+    [-49, 18, 33, 23, 5.8], [36, 12, 38, 28, 5.2], [-9, -13, 23, 14, 1.1], [59, -26, 30, 17, 8.8],
+    [-57, -74, 31, 42, 7.2], [45, -79, 32, 36, 5.8], [5, -126, 30, 28, 2.2],
+    [-42, -158, 28, 41, 12], [46, -175, 34, 44, 13], [-25, -188, 20, 28, 6.5],
+    [-46, -242, 35, 23, 4.4], [42, -269, 38, 27, 6.1], [17, -254, 14, 18, 2.6],
+    [-52, -311, 38, 24, 10.2], [19, -330, 28, 34, 8.4], [51, -347, 30, 22, 6.8],
+    [-45, -397, 35, 28, 8.1], [46, -373, 31, 31, 7.7], [76, -420, 26, 25, 4.8]
+  ],
+  "terraplanagem": [[1, -409, 13.5, 13.5, 0, 7.5]],
+  "fases": [
+    {
+      "name": "Mar de Dunas", "entry": -5, "exit": 19, "waves": [6],
+      "postos": [[16,70,-0.22]],
+      "ground": [0.73, 0.55, 0.32], "brief": "Cruze as dunas e encontre uma rota para a vila.",
+      "layout": [[-9, 19, 5, 1, 1.1, "B"], [10, 27, 5, 0.9, 1.35, "R"], [-23, 37, 6, 2, 4, "R"], [22, 43, 6, 0.9, 1.1, "B"], [-7, 56, 3, 1.5, 2.5, "C"], [8, 59, 9, 2.2, 2, "R"], [-16, 62, 11, 1.4, 2.6, "R"], [37, 51, 11, 4.7, 6, "R"]],
+      "palmeiras": [[-47, 22, 6], [56, 60, 5]]
+    },
+    {
+      "name": "Vila do Poço", "entry": 19, "exit": -11, "waves": [7],
+      "postos": [[3,62,0.08]],
+      "ground": [0.72, 0.57, 0.37], "brief": "Abra caminho pelas vielas e recupere os mapas no pátio do poço.",
+      "tarefa": { "tipo": "documentos", "ponto": [4, -94], "acao": "Recolher os mapas", "conclusao": "MAPAS RECOLHIDOS" },
+      "layout": [[-22, 22, 13, 6.5, 11, "H"], [-4, 25, 11, 4, 9, "H"], [18, 28, 12, 5.5, 11, "H"], [30, 43, 14, 6.3, 11, "H"], [-22, 48, 12, 5.5, 10, "H"], [-11, 57, 9.8, 4.4, 9, "H"], [14, 61, 12, 5.6, 12, "H"], [-26, 65, 9, 1.3, 2, "R"], [4, 39, 3, 0.9, 3, "C"]],
+      "palmeiras": [[8, 43, 7], [10, 48, 6], [-7, 42, 6], [-11, 35, 5], [24, 62, 5]]
+    },
+    {
+      "name": "Desfiladeiro do Sal", "entry": -11, "exit": 13, "waves": [6, 4],
+      "postos": [[-12,50,0.25]],
+      "ground": [0.62, 0.47, 0.32], "brief": "Atravesse o desfiladeiro e segure a passagem contra os reforços.",
+      "layout": [[-19, 22, 9, 5.5, 15, "R"], [24, 27, 15, 7, 19, "R"], [-5, 40, 5.5, 1.3, 4, "R"], [-25, 49, 15, 6.4, 17, "R"], [29, 54, 13, 5.6, 16, "R"], [11, 55, 7, 0.9, 1.2, "B"], [-9, 63, 4.8, 1.5, 5, "C"]]
+    },
+    {
+      "name": "Pátio de Suprimentos", "entry": 13, "exit": -16, "waves": [8],
+      "postos": [[-6,56,0.08]],
+      "ground": [0.65, 0.49, 0.31], "brief": "Tome o pátio e ative a baliza para orientar o esquadrão.",
+      "tarefa": { "tipo": "baliza", "ponto": [-3, -261], "acao": "Ativar a baliza", "conclusao": "BALIZA ATIVADA" },
+      "layout": [[-22, 23, 11, 5.8, 11, "H"], [21, 25, 11, 4.4, 8, "H"], [-6, 28, 5.5, 2.3, 2.6, "C"], [11, 34, 7, 1.8, 3, "C"], [-25, 42, 9, 2.5, 3, "C"], [-15, 49, 6, 2.5, 2.5, "C"], [17, 53, 10, 1, 1.4, "B"], [31, 61, 12, 4, 9, "H"], [7, 63, 5, 1.3, 3, "C"], [-22, 63, 7, 1.2, 1.35, "B"]]
+    },
+    {
+      "name": "Crista do Relé", "entry": -16, "exit": 6, "waves": [9],
+      "postos": [[19,59,-0.19]],
+      "ground": [0.71, 0.52, 0.34], "brief": "Suba a crista e desligue o relé que liga a guarnição à central.",
+      "tarefa": { "tipo": "radio", "ponto": [12, -331], "acao": "Desligar o relé", "conclusao": "RELÉ DESLIGADO" },
+      "layout": [[-22, 18, 9, 2.8, 3.6, "R"], [2, 25, 8, 1.1, 1.2, "B"], [16, 30, 10, 1.1, 1.4, "B"], [-12, 40, 9, 5.8, 9, "H"], [-3, 48, 7, 1.5, 3, "R"], [27, 47, 12, 4.6, 10, "R"], [-24, 61, 7, 1.6, 6, "C"], [-2, 66, 8, 1, 1.3, "B"], [25, 65, 8, 3, 7, "R"]]
+    },
+    {
+      "name": "Reduto da Areia", "entry": 6, "exit": 1, "waves": [8, 5],
+      "postos": [[-18,58,0.2],[17,56,-0.23]],
+      "ground": [0.68, 0.5, 0.32], "brief": "Tome o reduto e acione as duas travas da central subterrânea.",
+      "layout": [[-26, 20, 13, 2.8, 8, "R"], [19, 23, 12, 4.6, 10, "H"], [3, 31, 9.5, 1.1, 1.4, "B"], [-14, 40, 8, 1.4, 1.65, "B"], [-33, 48, 9, 4.8, 6, "R"], [28, 50, 9, 2.3, 6, "R"], [-13, 57, 5, 1.5, 2, "C"]]
+    }
+  ],
+  "bunker": {
+    "nome": "Central Subterrânea de Miragem",
+    "sala": "Sala do Marechal",
+    "coberturas": [[-10, -503, 3.8, 2.4, 1.65], [12, -504, 4, 2.4, 1.65], [-15, -513, 4, 5.7, 4.2], [20, -510, 4, 4, 4], [-6, -514, 2.9, 2.6, 1.4], [8, -514, 2.9, 2.6, 1.4]],
+    "cor": [0.49, 0.40, 0.31],
+    "chefe": {
+      "nome": "Marechal de Ferro", "titulo": "Marechal", "estilo": "assalto", "vida": 1580, "tamanho": 4.5,
+      "cor": [0.47, 0.36, 0.23], "capacete": [0.20, 0.24, 0.24],
+      "alcance": 58, "dano": 12, "acerto": 0.72, "rajada": 13, "rajadaFinal": 19,
+      "intervalo": 0.08, "aviso": 0.98, "recarga": 2.28, "armadura": 0.32, "exposicao": 1.45
+    }
+  },
+  "ambiente": { "color": 470, "wind": 0.24, "delay": 8, "detail": "dust" }
+}

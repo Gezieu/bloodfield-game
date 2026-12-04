@@ -1,0 +1,46 @@
+{
+  "nome": "Operação Linha de Fogo",
+  "briefing": "Atravesse uma frente de guerra aberta e derrube o Coronel Bastilha. As guarnições permanecem no mapa, os soldados podem perseguir você, e as metralhadoras fixas podem ser destruídas.",
+  "recorde": "campo-linha-de-fogo",
+  "frenteContinua": true,
+  "inicio": [0, 31],
+  "preview": [-8, 5, 33, 0.14, -0.06],
+  "atmosfera": [0.66, 0.65, 0.57],
+  "geracao": { "semente": 316, "profundidadeDoSetor": 80, "distanciaDoCheckpoint": 9 },
+  "morros": [[-31,18,20,23,3.5],[36,13,30,28,4],[-40,-64,27,32,4.7],[39,-89,24,33,3.8],[-23,-142,24,30,2.4],[49,-182,29,25,6],[-47,-239,27,31,5],[38,-259,19,22,3],[-33,-294,23,26,4.3],[41,-321,26,30,6.3],[-39,-390,29,32,5.4],[35,-395,26,29,3.8]],
+  "terraplanagem": [],
+  "metralhadora": { "vida": 150, "alcance": 48, "aviso": 0.55, "rajada": 8, "intervalo": 0.11, "recarga": 1.45, "dano": 9 },
+  "chefe": { "nome": "Coronel Bastilha", "titulo": "Coronel", "estilo": "comando", "posto": [1,-414], "vida": 1130, "tamanho": 2.25, "cor": [0.34,0.37,0.25], "capacete": [0.22,0.23,0.17], "dano": 16, "acerto": 0.73, "alcance": 58, "rajada": 8, "rajadaFinal": 13, "intervalo": 0.14, "aviso": 0.72, "recarga": 2.4, "armadura": 0.39, "exposicao": 1.45, "postos": [[-7,-416],[9,-411],[1,-420]] },
+  "fases": [
+    {
+      "name": "Campos de Lama", "entry": 0, "ground": [0.43,0.41,0.31], "brief": "Avance pelas primeiras coberturas. A guarnição está perto das cabanas.",
+      "layout": [[-5,17,6.5,2.2,3.5,"R"],[9,24,5,1.3,3,"R"],[-12,32,5,1,1.3,"B"],[7,45,6,1.25,3.8,"R"],[-16.7,57,11,3.6,9,"H"],[19.7,64,10,3.9,9,"H"],[-7,60,4.5,1.05,1.3,"B"],[13,56,5,1,1.3,"B"],[33,62,9,3.4,6,"R"],[-29,69,8,2.8,5,"R"]],
+      "guardas": [[-16.7,57,"sentinela"],[19.7,64,"sentinela"],[-31,67],[30,67],[-8,73],[10,77],[2,79]], "postos": [[-10,67,0.14],[12,74,-0.25]]
+    },
+    {
+      "name": "Linha dos Silos", "entry": -6, "ground": [0.47,0.43,0.34], "brief": "Alcance a estrada por entre os armazéns.",
+      "layout": [[-16,24,13,6.4,10,"H"],[15,27,12,5.1,9,"H"],[3,38,5,1.1,1.3,"B"],[-20,46,8,2.3,3,"C"],[20,48,10,5.3,8,"H"],[-12,58,5,1,1.3,"B"],[1,66,6,1.4,3,"C"]],
+      "guardas": [[-25,22],[7,27],[21,34],[-10,39],[-4,48],[30,54],[11,65]], "postos": [[-7,47,0.12],[25,58,-0.12]]
+    },
+    {
+      "name": "Estrada do Comboio", "entry": 3, "ground": [0.51,0.45,0.35], "brief": "O comboio abandonado oferece cobertura para cruzar a estrada.",
+      "layout": [[-19,24,7,1.8,4,"C"],[7,23,5,1.1,1.4,"B"],[20,34,8,2.9,5,"R"],[-8,41,4,2.3,9,"C"],[12,48,4.6,2.4,11,"C"],[-24,54,8,2.4,4,"R"],[-4,62,5,1.1,1.4,"B"]],
+      "guardas": [[-26,28],[14,31],[-5,34],[32,41],[-21,49],[1,56],[18,60]], "postos": [[1,45,0.06],[19,64,-0.26]]
+    },
+    {
+      "name": "Baixada da Usina", "entry": -2, "ground": [0.42,0.43,0.39], "brief": "A frente continua pela baixada industrial.",
+      "layout": [[-21,22,14,5.2,11,"H"],[19,27,13,5.8,10,"H"],[-1,34,7,2.3,4,"C"],[-20,48,10,2.8,6,"R"],[15,47,9,2.1,7,"C"],[-6,56,5,1,1.2,"B"],[26,66,9,2.4,7,"R"]],
+      "guardas": [[-32,26],[23,36],[8,39],[-8,44],[-24,55],[18,59],[2,67]], "postos": [[-12,47,0.24],[11,63,-0.23]]
+    },
+    {
+      "name": "Encosta da Bateria", "entry": 3, "ground": [0.48,0.44,0.36], "brief": "As posições no alto cobrem a subida ao comando.",
+      "layout": [[-17,25,9,3,5,"R"],[16,22,7,2.2,5,"R"],[7,37,6,1.1,1.2,"B"],[-17,45,10,1.1,1.6,"B"],[26,46,7,2.6,5,"R"],[-3,57,6,1.7,3,"C"],[15,63,6,1.1,1.3,"B"]],
+      "guardas": [[-24,29],[9,32],[29,33],[-10,39],[-25,51],[2,64],[22,65]], "postos": [[-11,50,0.18],[14,55,-0.18]]
+    },
+    {
+      "name": "Pátio do Comando", "entry": -10.8, "distanciaDoCheckpoint": 4, "ground": [0.42,0.42,0.35], "brief": "O Coronel Bastilha comanda a defesa do pátio a céu aberto.",
+      "layout": [[-7.5,5.5,10.8,3.15,8,"H"],[0,17,7.8,2.5,3.6,"R"],[-16.7,21,12,5.6,11,"H"],[17.1,23,13,4.1,9,"H"],[7,31,5,1.05,1.3,"B"],[-10,36,5.2,1.6,3,"C"],[14,47,5,1.1,1.3,"B"],[-15,52,6,1.1,1.3,"B"],[-24,63,9,3.1,5,"R"],[23,63,8,2.4,5,"R"]],
+      "guardas": [[-16.7,21,"sentinela"],[17.1,23,"sentinela"],[5,48],[-24,45],[27,47],[-8,51],[9,57],[17,66]], "postos": [[-11,57,0.27],[11,63,-0.27]]
+    }
+  ]
+}

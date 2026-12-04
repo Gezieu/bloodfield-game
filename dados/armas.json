@@ -1,0 +1,551 @@
+{
+  "familias": {
+    "pistol": {
+      "name": "Pistola",
+      "cool": 0.28,
+      "recoil": 0.02,
+      "spread": 0.02,
+      "dmg": 25
+    },
+    "revolver": {
+      "name": "Revólver",
+      "cool": 0.75,
+      "recoil": 0.05,
+      "spread": 0.012,
+      "dmg": 55
+    },
+    "deagle": {
+      "name": "Desert Eagle",
+      "cool": 0.5,
+      "recoil": 0.055,
+      "spread": 0.015,
+      "dmg": 50
+    },
+    "smg": {
+      "name": "Submetralhadora",
+      "cool": 0.06,
+      "recoil": 0.007,
+      "spread": 0.04,
+      "dmg": 14,
+      "auto": 1
+    },
+    "rifle": {
+      "name": "Fuzil",
+      "cool": 0.085,
+      "recoil": 0.011,
+      "spread": 0.025,
+      "dmg": 25,
+      "auto": 1
+    },
+    "lmg": {
+      "name": "Metralhadora",
+      "cool": 0.075,
+      "recoil": 0.011,
+      "spread": 0.05,
+      "dmg": 22,
+      "auto": 1
+    },
+    "dmr": {
+      "name": "Marksman",
+      "cool": 0.4,
+      "recoil": 0.03,
+      "spread": 0.01,
+      "dmg": 50
+    },
+    "shotgun": {
+      "name": "Shotgun",
+      "cool": 0.9,
+      "recoil": 0.05,
+      "spread": 0.05,
+      "pellets": 8,
+      "dmg": 14
+    },
+    "sniper": {
+      "name": "Sniper",
+      "cool": 1.25,
+      "recoil": 0.06,
+      "spread": 0.05,
+      "dmg": 60
+    },
+    "knife": {
+      "name": "Faca",
+      "cool": 0.45,
+      "recoil": 0,
+      "spread": 0,
+      "dmg": 60,
+      "melee": 1
+    },
+    "bazooka": {
+      "name": "Bazuca",
+      "cool": 2.2,
+      "recoil": 0.07,
+      "spread": 0,
+      "dmg": 0,
+      "boom": 1
+    }
+  },
+  "categorias": [
+    {
+      "nome": "Pistolas",
+      "secundaria": true,
+      "armas": [
+        {
+          "id": "glock",
+          "nome": "Glock 17",
+          "base": "pistol",
+          "icone": "pistol",
+          "estatisticas": {
+            "cool": 0.14,
+            "dmg": 22,
+            "recoil": 0.017,
+            "spread": 0.02,
+            "mag": 17,
+            "rl": 1.6,
+            "rng": 35
+          }
+        },
+        {
+          "id": "pt92",
+          "nome": "Taurus PT92",
+          "base": "pistol",
+          "icone": "pistol",
+          "estatisticas": {
+            "cool": 0.17,
+            "dmg": 25,
+            "recoil": 0.02,
+            "spread": 0.02,
+            "mag": 15,
+            "rl": 1.7,
+            "rng": 35
+          }
+        },
+        {
+          "id": "beretta",
+          "nome": "Beretta 92",
+          "base": "pistol",
+          "icone": "pistol",
+          "estatisticas": {
+            "cool": 0.16,
+            "dmg": 24,
+            "recoil": 0.019,
+            "spread": 0.019,
+            "mag": 15,
+            "rl": 1.7,
+            "rng": 35
+          }
+        },
+        {
+          "id": "p320",
+          "nome": "SIG Sauer P320",
+          "base": "pistol",
+          "icone": "pistol",
+          "estatisticas": {
+            "cool": 0.15,
+            "dmg": 24,
+            "recoil": 0.017,
+            "spread": 0.018,
+            "mag": 17,
+            "rl": 1.6,
+            "rng": 35
+          }
+        },
+        {
+          "id": "colt1911",
+          "nome": "Colt 1911",
+          "base": "pistol",
+          "icone": "pistol",
+          "estatisticas": {
+            "cool": 0.2,
+            "dmg": 34,
+            "recoil": 0.03,
+            "spread": 0.017,
+            "mag": 7,
+            "rl": 1.9,
+            "rng": 38
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Revólveres",
+      "secundaria": true,
+      "armas": [
+        {
+          "id": "python",
+          "nome": "Colt Python",
+          "base": "revolver",
+          "icone": "revolver",
+          "estatisticas": {
+            "cool": 0.55,
+            "dmg": 58,
+            "recoil": 0.055,
+            "spread": 0.012,
+            "mag": 6,
+            "rl": 3.4,
+            "rng": 50
+          }
+        },
+        {
+          "id": "sw686",
+          "nome": "S&W Model 686",
+          "base": "revolver",
+          "icone": "revolver",
+          "estatisticas": {
+            "cool": 0.5,
+            "dmg": 52,
+            "recoil": 0.05,
+            "spread": 0.012,
+            "mag": 6,
+            "rl": 3.2,
+            "rng": 50
+          }
+        },
+        {
+          "id": "taurus856",
+          "nome": "Taurus 856",
+          "base": "revolver",
+          "icone": "revolver",
+          "estatisticas": {
+            "cool": 0.42,
+            "dmg": 38,
+            "recoil": 0.034,
+            "spread": 0.015,
+            "mag": 6,
+            "rl": 2.8,
+            "rng": 35
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Fuzis e rifles",
+      "secundaria": false,
+      "armas": [
+        {
+          "id": "ak47",
+          "nome": "AK-47",
+          "base": "rifle",
+          "icone": "ak",
+          "estatisticas": {
+            "cool": 0.1,
+            "dmg": 30,
+            "recoil": 0.016,
+            "spread": 0.03,
+            "mag": 30,
+            "rl": 2.6,
+            "rng": 65
+          }
+        },
+        {
+          "id": "ar15",
+          "nome": "AR-15",
+          "base": "rifle",
+          "icone": "ar",
+          "estatisticas": {
+            "cool": 0.095,
+            "dmg": 25,
+            "recoil": 0.009,
+            "spread": 0.02,
+            "mag": 30,
+            "rl": 2.1,
+            "rng": 70,
+            "auto": 0
+          }
+        },
+        {
+          "id": "m16",
+          "nome": "M16",
+          "base": "rifle",
+          "icone": "ar",
+          "estatisticas": {
+            "cool": 0.07,
+            "dmg": 25,
+            "recoil": 0.01,
+            "spread": 0.02,
+            "mag": 30,
+            "rl": 2.2,
+            "rng": 75,
+            "auto": 0,
+            "burst": 3,
+            "bcd": 0.34
+          }
+        },
+        {
+          "id": "ia2",
+          "nome": "IMBEL IA2",
+          "base": "rifle",
+          "icone": "ar",
+          "estatisticas": {
+            "cool": 0.095,
+            "dmg": 26,
+            "recoil": 0.011,
+            "spread": 0.024,
+            "mag": 30,
+            "rl": 2.2,
+            "rng": 70
+          }
+        },
+        {
+          "id": "fal",
+          "nome": "FN FAL",
+          "base": "rifle",
+          "icone": "ak",
+          "estatisticas": {
+            "cool": 0.115,
+            "dmg": 40,
+            "recoil": 0.024,
+            "spread": 0.03,
+            "mag": 20,
+            "rl": 2.7,
+            "rng": 85
+          }
+        },
+        {
+          "id": "rem700",
+          "nome": "Remington 700",
+          "base": "sniper",
+          "icone": "sniper",
+          "estatisticas": {
+            "cool": 1.25,
+            "dmg": 100,
+            "recoil": 0.06,
+            "spread": 0.05,
+            "mag": 5,
+            "rl": 3.6,
+            "rng": 400
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Espingardas",
+      "secundaria": false,
+      "armas": [
+        {
+          "id": "moss500",
+          "nome": "Mossberg 500",
+          "base": "shotgun",
+          "icone": "pump",
+          "estatisticas": {
+            "cool": 0.95,
+            "dmg": 12,
+            "recoil": 0.05,
+            "spread": 0.05,
+            "mag": 6,
+            "rl": 3.8,
+            "rng": 16,
+            "pellets": 9
+          }
+        },
+        {
+          "id": "m4",
+          "nome": "Benelli M4",
+          "base": "shotgun",
+          "icone": "pump",
+          "estatisticas": {
+            "cool": 0.36,
+            "dmg": 11,
+            "recoil": 0.05,
+            "spread": 0.05,
+            "mag": 7,
+            "rl": 3.6,
+            "rng": 15,
+            "pellets": 8
+          }
+        },
+        {
+          "id": "cbc",
+          "nome": "CBC Pump",
+          "base": "shotgun",
+          "icone": "pump",
+          "estatisticas": {
+            "cool": 1,
+            "dmg": 12,
+            "recoil": 0.052,
+            "spread": 0.05,
+            "mag": 5,
+            "rl": 3.2,
+            "rng": 16,
+            "pellets": 8
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Submetralhadoras",
+      "secundaria": false,
+      "armas": [
+        {
+          "id": "mp5",
+          "nome": "HK MP5",
+          "base": "smg",
+          "icone": "smg",
+          "estatisticas": {
+            "cool": 0.075,
+            "dmg": 18,
+            "recoil": 0.008,
+            "spread": 0.034,
+            "mag": 30,
+            "rl": 2.2,
+            "rng": 35
+          }
+        },
+        {
+          "id": "mp40",
+          "nome": "MP40",
+          "base": "smg",
+          "icone": "smg",
+          "estatisticas": {
+            "cool": 0.105,
+            "dmg": 20,
+            "recoil": 0.01,
+            "spread": 0.036,
+            "mag": 32,
+            "rl": 2.5,
+            "rng": 35
+          }
+        },
+        {
+          "id": "tommy",
+          "nome": "Thompson",
+          "base": "smg",
+          "icone": "smg",
+          "estatisticas": {
+            "cool": 0.08,
+            "dmg": 24,
+            "recoil": 0.013,
+            "spread": 0.04,
+            "mag": 30,
+            "rl": 2.8,
+            "rng": 38
+          }
+        },
+        {
+          "id": "smt9",
+          "nome": "Taurus SMT9",
+          "base": "smg",
+          "icone": "smg",
+          "estatisticas": {
+            "cool": 0.07,
+            "dmg": 17,
+            "recoil": 0.008,
+            "spread": 0.036,
+            "mag": 30,
+            "rl": 2.2,
+            "rng": 35
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Metralhadoras",
+      "secundaria": false,
+      "armas": [
+        {
+          "id": "mag",
+          "nome": "FN MAG",
+          "base": "lmg",
+          "icone": "mg",
+          "estatisticas": {
+            "cool": 0.085,
+            "dmg": 33,
+            "recoil": 0.015,
+            "spread": 0.055,
+            "mag": 100,
+            "rl": 5.8,
+            "rng": 70
+          }
+        },
+        {
+          "id": "minimi",
+          "nome": "FN Minimi",
+          "base": "lmg",
+          "icone": "mg",
+          "estatisticas": {
+            "cool": 0.07,
+            "dmg": 26,
+            "recoil": 0.011,
+            "spread": 0.05,
+            "mag": 100,
+            "rl": 5.2,
+            "rng": 70
+          }
+        },
+        {
+          "id": "m2",
+          "nome": "Browning M2",
+          "base": "lmg",
+          "icone": "mg",
+          "estatisticas": {
+            "cool": 0.11,
+            "dmg": 62,
+            "recoil": 0.032,
+            "spread": 0.07,
+            "mag": 100,
+            "rl": 7.5,
+            "rng": 100
+          }
+        },
+        {
+          "id": "m134",
+          "nome": "Minigun M134",
+          "base": "lmg",
+          "icone": "minigun",
+          "estatisticas": {
+            "cool": 0.035,
+            "dmg": 13,
+            "recoil": 0.004,
+            "spread": 0.06,
+            "mag": 500,
+            "rl": 9,
+            "rng": 60
+          }
+        }
+      ]
+    }
+  ],
+  "modelosGenericos": {
+    "pistol": [
+      0.2,
+      0.07,
+      0.1,
+      [0.16, 0.16, 0.18],
+      0
+    ],
+    "revolver": [
+      0.18,
+      0.08,
+      0.12,
+      [0.4, 0.4, 0.44],
+      0
+    ],
+    "deagle": [
+      0.26,
+      0.085,
+      0.1,
+      [0.6, 0.6, 0.64],
+      0
+    ],
+    "smg": [
+      0.3,
+      0.075,
+      0.14,
+      [0.14, 0.14, 0.16],
+      1
+    ],
+    "lmg": [
+      0.42,
+      0.1,
+      0.2,
+      [0.2, 0.22, 0.17],
+      2
+    ],
+    "dmr": [
+      0.42,
+      0.08,
+      0.16,
+      [0.22, 0.18, 0.12],
+      3
+    ]
+  }
+}
